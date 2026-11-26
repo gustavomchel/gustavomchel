@@ -6,7 +6,7 @@
 <!-- Texto digitando -->
 <p align="center">
   <a href="https://github.com/gustavomchel">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Construindo+backends+s%C3%B3lidos+em+Python;Um+endpoint+de+cada+vez+%F0%9F%9A%80;Django+%E2%80%A2+Django+REST+Framework+%E2%80%A2+PostgreSQL;Aberto+a+oportunidades!" alt="Texto digitando" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Construindo+backends+s%C3%B3lidos+em+Python;Um+endpoint+de+cada+vez+%F0%9F%9A%80;Django+%E2%80%A2+Django+REST+Framework+%E2%80%A2+PostgreSQL;" alt="Texto digitando" />
   </a>
 </p>
 
