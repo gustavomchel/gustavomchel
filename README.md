@@ -67,18 +67,13 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gustavomchel&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&border_color=1f2937&locale=pt-br" alt="Estatísticas do GitHub" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gustavomchel&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&border_color=1f2937&locale=pt-br" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gustavomchel&background=0d1117&border=1f2937&ring=38bdf8&fire=38bdf8&currStreakNum=e6f7ff&sideNums=e6f7ff&currStreakLabel=38bdf8&sideLabels=c9d1d9&dates=8b949e&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
 ## 📈 Gráfico de contribuições
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gustavomchel&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=e6f7ff&area=true&area_color=38bdf8&hide_border=false&custom_title=Contribui%C3%A7%C3%B5es%20de%20Gustavo" alt="Gráfico de contribuições" />
+  <img src="https://streak-stats.demolab.com?user=gustavomchel&background=0d1117&border=1f2937&ring=38bdf8&fire=38bdf8&currStreakNum=e6f7ff&sideNums=e6f7ff&currStreakLabel=38bdf8&sideLabels=c9d1d9&dates=8b949e&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
 ---
