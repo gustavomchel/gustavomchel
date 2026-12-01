@@ -56,14 +56,6 @@
 
 <p align="center"> <a href="https://github.com/gustavomchel/monitoramento-hidrologico"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=gustavomchel&repo=monitoramento-hidrologico&theme=tokyonight&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&border_color=1f2937" alt="monitoramento-hidrologico" /> </a> <a href="https://github.com/gustavomchel/biblioteca-api-django"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=gustavomchel&repo=biblioteca-api-django&theme=tokyonight&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&border_color=1f2937" alt="biblioteca-api-django" /> </a> <a href="https://github.com/gustavomchel/modelagem_clinica"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=gustavomchel&repo=modelagem_clinica&theme=tokyonight&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&border_color=1f2937" alt="modelagem_clinica" /> </a> </p>
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| 🌊 [**monitoramento-hidrologico**](https://github.com/gustavomchel/monitoramento-hidrologico) | Sistema de monitoramento de estações, rios e observações de nível e chuva, com geração de dados e importação via CSV | Python · Django · SQLite |
-| 📚 [**biblioteca-api-django**](https://github.com/gustavomchel/biblioteca-api-django) | API REST para gestão de biblioteca | Python · Django · DRF |
-| 🏥 [**modelagem_clinica**](https://github.com/gustavomchel/modelagem_clinica) | Modelagem de dados para o contexto clínico | Python · Banco de dados |
-
----
-
 ## 📊 Estatísticas
 
 <p align="center">
