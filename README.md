@@ -31,7 +31,6 @@
 - 🐍 Desenvolvedor **Backend Python**, focado em construir APIs bem estruturadas
 - 🌱 Praticando projetos com **Django** e **Django REST Framework**
 - 🗄️ Gosto de modelar dados e transformar informação bruta em sistemas úteis
-- 💼 **Aberto a oportunidades** — vamos conversar!
 
 ---
 
