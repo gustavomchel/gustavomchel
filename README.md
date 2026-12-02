@@ -58,7 +58,7 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gustavomchel&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&border_color=1f2937&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gustavomchel&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&border_color=1f2937&locale=pt-br" alt="Linguagens mais usadas" />
 </p>
 
 ## 📈 Gráfico de contribuições
