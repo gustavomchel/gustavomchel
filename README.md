@@ -54,7 +54,7 @@
 ## 🚀 Projetos em destaque
 
 <p align="center">
-  <a href="https://github.com/gustavomchel/monitoramento-hidrologico">
+  <a href="https://github.com/gustavomchel/monitoramento-hidrologico-fullstack.git">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=gustavomchel&repo=monitoramento-hidrologico&theme=tokyonight&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&border_color=1f2937" alt="monitoramento-hidrologico" />
   </a>
   <a href="https://github.com/gustavomchel/biblioteca-api-django">
